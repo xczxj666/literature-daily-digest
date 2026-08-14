@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Daily Digest"
+  short_description: "Generate quality-filtered daily literature digests."
+  default_prompt: "Use $literature-daily-digest to generate today's quality-filtered literature digest."

@@ -1,0 +1,8 @@
+{
+  "name": "literature-daily-digest-skill",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0"
+  }
+}

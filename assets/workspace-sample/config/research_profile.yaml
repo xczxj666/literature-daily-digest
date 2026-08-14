@@ -1,0 +1,28 @@
+profile:
+  name: "Example computational-catalysis group"
+  source_page: ""
+
+research_interests:
+  - "machine-learning interatomic potentials"
+  - "dynamic catalysis"
+  - "constant-potential simulations"
+  - "electrochemical interfaces"
+  - "single-atom catalysts"
+  - "molecular dynamics"
+
+followed_researchers: []
+
+preferred_journals:
+  - "National Science Review"
+  - "Journal of the American Chemical Society"
+  - "ACS Catalysis"
+  - "Nature Catalysis"
+
+daily_recommendations_min: 5
+daily_recommendations: 10
+discovery_window_days: 7
+rediscovery_days: 60
+
+quality_filter:
+  cas_partitions: ["1?", "2?"]
+  exclude_unknown_metrics: true

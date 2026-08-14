@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "keywords": [
+    "machine-learning interatomic potentials",
+    "dynamic catalysis",
+    "constant potential",
+    "electrochemical interface"
+  ],
+  "followed_researchers": [],
+  "followed_journals": [],
+  "sources": ["OpenAlex", "Crossref", "arXiv", "Semantic Scholar", "PubMed", "X-MOL"]
+}

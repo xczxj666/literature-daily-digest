@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "smtp_host": "smtp.example.org",
+  "port": 465,
+  "from": "your-address@example.org",
+  "to": ["recipient@example.org"],
+  "username": "your-address@example.org",
+  "password_env": "LITERATURE_DIGEST_SMTP_PASSWORD",
+  "subject": "Literature Daily Digest"
+}

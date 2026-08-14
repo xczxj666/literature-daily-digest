@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "metric_note": "Seed catalog only. Refresh and verify journal metrics before relying on them for selection.",
+  "journals": [
+    {
+      "name": "National Science Review",
+      "aliases": ["NSR"],
+      "cas_partition": "1?",
+      "cas_year": 2025,
+      "jcr_quartile": "Q1",
+      "impact_factor": 18.1,
+      "impact_factor_year": 2025,
+      "metrics_status": "seed"
+    },
+    {
+      "name": "Journal of the American Chemical Society",
+      "aliases": ["JACS"],
+      "cas_partition": "1?",
+      "cas_year": 2025,
+      "jcr_quartile": "Q1",
+      "impact_factor": 16.6,
+      "impact_factor_year": 2025,
+      "metrics_status": "seed"
+    },
+    {
+      "name": "ACS Catalysis",
+      "aliases": [],
+      "cas_partition": "1?",
+      "cas_year": 2025,
+      "jcr_quartile": "Q1",
+      "impact_factor": 13.6,
+      "impact_factor_year": 2025,
+      "metrics_status": "seed"
+    },
+    {
+      "name": "Nature Catalysis",
+      "aliases": [],
+      "cas_partition": "1?",
+      "cas_year": 2025,
+      "jcr_quartile": "Q1",
+      "impact_factor": 48.3,
+      "impact_factor_year": 2025,
+      "metrics_status": "seed"
+    }
+  ]
+}
