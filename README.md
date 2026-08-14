@@ -4,6 +4,23 @@
 
 > The accompanying [`SKILL.md`](SKILL.md) is the instruction entrypoint for Codex. This README is a concise guide for people setting up the project.
 
+<p align="center">
+  <img src="assets/workflow-overview.png" alt="Literature Daily Digest workflow overview" width="100%">
+</p>
+
+## 工作流
+
+```mermaid
+flowchart LR
+  P[研究画像] --> S[多源候选检索]
+  S --> D[规范化与去重]
+  D --> Q[质量过滤与排序]
+  Q --> E[指标补全与中文翻译]
+  E --> R[每日 HTML / JSON 日报]
+  R --> L[累计文献库]
+  R --> M[可选邮件投递]
+```
+
 ## 功能
 
 - 从 OpenAlex、Crossref、arXiv、Semantic Scholar、PubMed 和 X-MOL 获取候选文献。
@@ -75,19 +92,6 @@ Copy-Item '.\assets\workspace-sample\*' $workspace -Recurse
 ```
 
 通过 `scripts/register_daily_task.ps1` 注册计划任务前，也应先确认手动运行和邮件投递均成功。
-
-## 工作流
-
-```mermaid
-flowchart LR
-  P[研究画像] --> S[多源候选检索]
-  S --> D[规范化与去重]
-  D --> Q[质量过滤与排序]
-  Q --> E[指标补全与中文翻译]
-  E --> R[每日 HTML / JSON 日报]
-  R --> L[累计文献库]
-  R --> M[可选邮件投递]
-```
 
 ## 重要边界
 
